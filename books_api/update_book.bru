@@ -1,0 +1,24 @@
+meta {
+  name: update_book
+  type: http
+  seq: 1
+}
+
+put {
+  url: http://127.0.0.1:5000/update_book/1
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "title": "The Hobbit Updated",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "year_published": 1938
+  }
+}
